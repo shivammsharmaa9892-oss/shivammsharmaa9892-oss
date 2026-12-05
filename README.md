@@ -1,4 +1,5 @@
-git clone https://github.com/<shivammsharmaa9892-oss>/shivammsharmaa9892-oss.git
-cd shivammsharmaa9892-oss
-# copy the SVGs and README.md in, then:
-git add . && git commit -m "Add animated hero" && git push
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="kerning-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="kerning-light.svg">
+  <img alt="Hi, I'm Shivam" src="kerning-light.svg" width="830">
+</picture>
